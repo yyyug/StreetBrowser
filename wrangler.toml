@@ -2,9 +2,9 @@ name = "streetbrowser"
 compatibility_date = "2026-05-01"
 workers_dev = true
 
-[assets]
-directory = "public"
-
 routes = [
   { pattern = "streetbrowser.inclu.si/*", zone_name = "inclu.si" },
 ]
+
+[assets]
+directory = "public"
