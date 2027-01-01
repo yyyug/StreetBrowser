@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>香港文字街道瀏覽器</title>
+<title>文字街道瀏覽器</title>
 <style>
   :root{
     --bg:#f4f6f3; --panel:#ffffff; --ink:#17211c; --muted:#55645b;
@@ -141,7 +141,7 @@
 <body>
 <div class="wrap">
   <header class="sign">
-    <h1 id="home-heading" tabindex="-1">香港文字街道瀏覽器</h1>
+    <h1 id="home-heading" tabindex="-1">文字街道瀏覽器</h1>
   </header>
 
   <main id="home">
@@ -269,7 +269,7 @@ var region = 'hk', zhStreetNames = false;
 var jpAreas = [], jpStreets = [], jpZhMap = {};
 var jpIndexPromise = null, jpRailData = null, jpRailPromise = null;
 function isJP() { return region === 'jp'; }
-function regionTitle() { return isJP() ? '日本文字街道瀏覽器' : '香港文字街道瀏覽器'; }
+function regionTitle() { return isJP() ? '日本文字街道瀏覽器' : '文字街道瀏覽器'; }
 function streetList() { return isJP() ? jpStreets : STREETS; }
 function groupNames() { return isJP() ? jpAreas : DISTRICTS; }
 function displayStreetName(name, zh) {
